@@ -1,0 +1,13 @@
+# CODEOWNERS
+# Vervang onderstaande placeholders door echte GitHub-gebruikers of -teams (bijv. @org/team).
+# Meer info: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Alles in de repo – standaard eigenaar
+*                                   @your-username
+
+# Specifieke paden/patronen
+README.md                           @your-username
+install_apache_mysql.sh             @your-username
+site.yml                            @your-username
+templates/**                        @your-username
+.github/**                          @your-username

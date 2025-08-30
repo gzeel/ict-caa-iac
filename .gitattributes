@@ -1,0 +1,12 @@
+# Normalize line endings
+* text=auto
+
+# Treat these as text
+*.yml text
+*.yaml text
+*.md text
+*.sh text eol=lf
+*.json text
+
+# Linguist documentation
+docs/** linguist-documentation
